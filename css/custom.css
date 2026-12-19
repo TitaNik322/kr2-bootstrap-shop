@@ -134,28 +134,12 @@ a {
   aspect-ratio: 4 / 3;
   object-fit: cover;
 }
-.hero__caption {
-  position: absolute;
-  inset: auto 0 0;
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 2.5rem 1.5rem 1.5rem;
-  background: linear-gradient(transparent, #000b);
-  color: white;
-  font-size: 0.85rem;
-}
 .eyebrow {
   color: #5d655f;
   font-size: 0.7rem;
   font-weight: 650;
   letter-spacing: 0.13em;
   text-transform: uppercase;
-}
-.feature-number {
-  color: #456b38;
-  font-size: 0.7rem;
-  font-weight: 700;
 }
 .section-space {
   padding-top: 4rem;
@@ -385,10 +369,6 @@ main:focus {
   }
   .hero__title {
     font-size: 2.6rem;
-  }
-  .hero__caption {
-    padding: 2.5rem 1rem 1rem;
-    font-size: 0.75rem;
   }
   .section-space {
     padding-top: 2.5rem;

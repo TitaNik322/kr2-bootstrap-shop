@@ -65,7 +65,7 @@
     }
     refreshFavorites();
     notify(
-      `${byId.get(id).name} ${had ? 'убран из избранного' : 'добавлен в избранное'}.${storageAvailable ? '' : ' Сохранение в браузере недоступно.'}`,
+      `${byId.get(id).name} ${had ? 'убран из избранного' : 'добавлен в избранное'}${storageAvailable ? '' : ' (сохранение недоступно)'}`,
     );
     if (document.getElementById('favoritesGrid') && had) {
       (
@@ -235,7 +235,7 @@
     const warning = document.createElement('div');
     warning.className = 'alert alert-warning';
     warning.setAttribute('role', 'alert');
-    warning.textContent = 'Товар из ссылки не найден. Выберите доступный товар из списка.';
+    warning.textContent = 'Товар по ссылке не найден. Выберите модель из списка';
     form.prepend(warning);
   }
   function orderValues() {
@@ -350,7 +350,7 @@
     if (!pendingOrder || completed) return;
     confirmButton.disabled = true;
     document.getElementById('successText').textContent =
-      `${pendingOrder.product.name} × ${pendingOrder.quantity}. Итого: ${money(pendingOrder.total)}. Данные проверены в браузере; в магазин ничего не отправлено.`;
+      `${pendingOrder.product.name} × ${pendingOrder.quantity} на сумму ${money(pendingOrder.total)}. Это учебная заявка, данные остались в браузере`;
     completed = true;
     pendingOrder = null;
     document.getElementById('confirmationDetails').replaceChildren();

@@ -84,14 +84,12 @@
         </ol>
       </nav>
       <section class="container pt-3 pb-5">
-        <p class="eyebrow mb-3">Почти у вас</p>
         <h1 class="display-5 fw-semibold mb-3">Оформление заявки</h1>
         <p class="text-body-secondary lead mb-0">
-          Выбери клавиатуру и способ получения. На следующем шаге можно проверить все данные.
+          Выберите клавиатуру и способ получения, затем проверьте заявку
         </p>
         <div class="alert alert-info mt-4" role="note">
-          Проверьте состав и контакты перед завершением. Отправка на сервер не подключена: введённые
-          данные остаются в этой вкладке.
+          Это учебная форма. Введённые данные остаются в этой вкладке
         </div>
         <div
           class="alert alert-success mt-4"
@@ -111,9 +109,9 @@
               <fieldset disabled="" id="orderFields">
                 <legend class="visually-hidden">Данные заявки</legend>
                 <div class="alert alert-danger" hidden="" id="formErrors" role="alert">
-                  Проверьте отмеченные поля.
+                  Проверьте отмеченные поля
                 </div>
-                <h2 class="h4 mb-4">01 / Ваш выбор</h2>
+                <h2 class="h4 mb-4">Товар и количество</h2>
                 <div class="row g-3">
                   <div class="col-12 col-md-8">
                     <label class="form-label" for="orderProduct">
@@ -127,7 +125,7 @@
                       <option value="razer-huntsman-v2">Razer Huntsman V2 — 17 990 ₽</option>
                     </select>
                     <div class="invalid-feedback" id="orderProductError">
-                      Выберите товар из списка.
+                      Выберите товар из списка
                     </div>
                   </div>
                   <div class="col-12 col-md-4">
@@ -143,10 +141,10 @@
                       type="number"
                       value="1"
                     />
-                    <div class="invalid-feedback" id="quantityError">Целое число от 1 до 10.</div>
+                    <div class="invalid-feedback" id="quantityError">Целое число от 1 до 10</div>
                   </div>
                 </div>
-                <h2 class="h4 mt-5 mb-4">02 / Контактные данные</h2>
+                <h2 class="h4 mt-5 mb-4">Контактные данные</h2>
                 <div class="row g-3">
                   <div class="col-12">
                     <label class="form-label" for="customerName"> Имя * </label>
@@ -161,7 +159,7 @@
                       required=""
                     />
                     <div class="invalid-feedback" id="customerNameError">
-                      Введите имя: от 2 до 80 символов.
+                      Введите имя: от 2 до 80 символов
                     </div>
                   </div>
                   <div class="col-12 col-md-6">
@@ -177,7 +175,7 @@
                       type="email"
                     />
                     <div class="invalid-feedback" id="emailError">
-                      Введите корректный адрес электронной почты.
+                      Введите корректный адрес электронной почты
                     </div>
                   </div>
                   <div class="col-12 col-md-6">
@@ -196,13 +194,13 @@
                         type="tel"
                       />
                       <div class="invalid-feedback" id="phoneError">
-                        Введите номер РФ: +7 или 8 и ещё 10 цифр.
+                        Введите номер РФ: +7 или 8 и ещё 10 цифр
                       </div>
                     </div>
-                    <p class="form-text" id="phoneHint">Допустимы пробелы, скобки и дефисы.</p>
+                    <p class="form-text" id="phoneHint">Допустимы пробелы, скобки и дефисы</p>
                   </div>
                 </div>
-                <h2 class="h4 mt-5 mb-4">03 / Получение и пожелания</h2>
+                <h2 class="h4 mt-5 mb-4">Получение и комментарий</h2>
                 <fieldset class="mb-3">
                   <legend class="fs-6">Способ получения *</legend>
                   <div class="form-check mb-2">
@@ -242,7 +240,7 @@
                     name="address"
                   />
                   <div class="invalid-feedback" id="addressError">
-                    Укажите город, улицу и дом (от 8 символов).
+                    Укажите город, улицу и дом (от 8 символов)
                   </div>
                 </div>
                 <div class="mb-4">
@@ -268,14 +266,14 @@
                     type="checkbox"
                   />
                   <label class="form-check-label" for="consent">
-                    Согласен на обработку введённых данных в рамках
+                    Согласен с
                     <a href="privacy.html" rel="noopener" target="_blank"
                       >условиями обработки данных</a
                     >
                     *
                   </label>
                   <div class="invalid-feedback" id="consentError">
-                    Подтвердите согласие для продолжения.
+                    Подтвердите согласие для продолжения
                   </div>
                 </div>
                 <button class="btn btn-primary btn-lg w-100" type="submit">
@@ -296,7 +294,7 @@
                   </svg>
                 </button>
                 <p class="form-text mt-3">
-                  * Обязательные поля. На следующем шаге можно вернуться к редактированию.
+                  * Обязательные поля
                 </p>
               </fieldset>
             </form>
@@ -329,7 +327,7 @@
                 <span> Итого </span>
                 <span id="summaryTotal"> 0 ₽ </span>
               </div>
-              <p class="small text-body-secondary mt-3 mb-0">Списание средств не производится.</p>
+              <p class="small text-body-secondary mt-3 mb-0">Списание средств не производится</p>
             </div>
           </aside>
         </div>
@@ -355,7 +353,7 @@
             <div class="modal-body">
               <dl class="mb-0" id="confirmationDetails"></dl>
               <p class="small text-body-secondary mt-3 mb-0">
-                Контактные данные не отправляются на сервер и не сохраняются после перезагрузки.
+                Контактные данные не отправляются на сервер и не сохраняются после перезагрузки
               </p>
             </div>
             <div class="modal-footer">
@@ -375,10 +373,10 @@
         <div class="row g-4">
           <div class="col-12 col-md-6">
             <a class="brand text-decoration-none text-white" href="index.html">KeyboardShop®</a>
-            <p class="site-footer__muted mt-3">Найди свой ритм.<br />Начни с первого нажатия.</p>
+            <p class="site-footer__muted mt-3">Механические и оптические клавиатуры</p>
           </div>
           <div class="col-6 col-md-3">
-            <h2 class="h6">Исследуйте</h2>
+            <h2 class="h6">Магазин</h2>
             <ul class="list-unstyled">
               <li>
                 <a href="catalog.html"> Каталог </a>
@@ -409,7 +407,7 @@
         <div
           class="border-top border-secondary mt-4 pt-3 d-flex flex-wrap justify-content-between gap-2 small site-footer__muted"
         >
-          <span>© 2026 KeyboardShop</span><span>Клавиатуры с характером</span>
+          <span>© 2026 KeyboardShop</span>
         </div>
       </div>
     </footer>
@@ -429,8 +427,7 @@
     </div>
     <noscript>
       <div class="alert alert-warning container my-3">
-        Для фильтров, избранного и подтверждения заявки включите JavaScript. Страницы и описания
-        товаров доступны без него.
+        Включите JavaScript для фильтров, избранного и проверки заявки
       </div>
     </noscript>
     <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
