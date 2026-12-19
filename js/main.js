@@ -350,7 +350,7 @@
     if (!pendingOrder || completed) return;
     confirmButton.disabled = true;
     document.getElementById('successText').textContent =
-      `${pendingOrder.product.name} × ${pendingOrder.quantity} на сумму ${money(pendingOrder.total)}. Это учебная заявка, данные остались в браузере`;
+      `${pendingOrder.product.name} × ${pendingOrder.quantity} на сумму ${money(pendingOrder.total)}`;
     completed = true;
     pendingOrder = null;
     document.getElementById('confirmationDetails').replaceChildren();
