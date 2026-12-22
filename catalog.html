@@ -49,25 +49,6 @@
               </li>
             </ul>
             <div class="d-flex gap-2 pt-3 pt-lg-0">
-              <a aria-label="Избранное" class="btn btn-light" href="favorites.html">
-                <svg
-                  aria-hidden="true"
-                  class="icon"
-                  fill="none"
-                  height="22"
-                  stroke="currentColor"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="1.7"
-                  viewBox="0 0 24 24"
-                  width="22"
-                >
-                  <path
-                    d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"
-                  ></path>
-                </svg>
-                <span class="badge text-bg-dark" data-favorite-count=""> 0 </span>
-              </a>
               <a class="btn btn-outline-dark" href="order.html"> Оставить заявку </a>
             </div>
           </div>
@@ -85,337 +66,174 @@
       </nav>
       <section class="container pt-3 pb-5">
         <h1 class="display-5 fw-semibold mb-3">Каталог клавиатур</h1>
-        <p class="text-body-secondary lead mb-0">
-          Поиск по названию и фильтры по типу, цене и скидкам
-        </p>
         <div class="row g-4 mt-4">
-          <aside aria-label="Фильтры каталога" class="col-12 col-lg-3">
-            <form class="catalog-filters rounded-4 p-3 p-xl-4" id="catalogFilters">
-              <div class="d-flex justify-content-between align-items-center mb-4">
-                <h2 class="h5 mb-0">Фильтры</h2>
-                <button class="btn btn-link btn-sm p-0" type="reset">Сбросить</button>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card product-card h-100">
+              <div class="product-card__visual position-relative">
+                <a aria-hidden="true" href="product.html" tabindex="-1"
+                  ><img
+                    alt=""
+                    class="card-img-top"
+                    height="500"
+                    loading="lazy"
+                    src="images/lynace-k1.webp"
+                    width="800"
+                /></a>
+                <span class="badge product-card__badge">Новинка</span>
               </div>
-              <label class="form-label" for="search"> Поиск </label>
-              <div class="input-group mb-4">
-                <span class="input-group-text">
-                  <svg
-                    aria-hidden="true"
-                    class="icon"
-                    fill="none"
-                    height="22"
-                    stroke="currentColor"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="1.7"
-                    viewBox="0 0 24 24"
-                    width="22"
+              <div class="card-body p-4 d-flex flex-column">
+                <p class="eyebrow mb-2">Механические</p>
+                <h3 class="h5 card-title">
+                  <a class="text-decoration-none text-body" href="product.html"
+                    >Lynace K1 Dragon</a
                   >
-                    <path d="m21 21-5-5M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z"></path>
-                  </svg>
-                </span>
-                <input
-                  autocomplete="off"
-                  class="form-control"
-                  id="search"
-                  maxlength="80"
-                  name="search"
-                  placeholder="Название товара"
-                  type="search"
-                />
-              </div>
-              <label class="form-label" for="category">Тип клавиатуры</label>
-              <select class="form-select mb-4" id="category" name="category">
-                <option value="">Все типы</option>
-                <option>Механические</option>
-                <option>Оптические</option>
-              </select>
-              <label class="form-label" for="maxPrice"> Цена до, ₽ </label>
-              <input
-                class="form-control mb-4"
-                id="maxPrice"
-                max="999999"
-                min="0"
-                name="maxPrice"
-                placeholder="Без ограничений"
-                step="1"
-                type="number"
-              />
-              <div class="form-check">
-                <input class="form-check-input" id="sale" name="sale" type="checkbox" />
-                <label class="form-check-label" for="sale"> Только со скидкой </label>
-              </div>
-            </form>
-          </aside>
-          <div class="col-12 col-lg-9">
-            <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
-              <p
-                aria-live="polite"
-                class="mb-0 text-body-secondary"
-                id="catalogCount"
-                role="status"
-              >
-                Найдено товаров: 3
-              </p>
-              <div class="d-flex align-items-center gap-2">
-                <label class="small text-nowrap" for="sort"> Сначала </label>
-                <select class="form-select form-select-sm" id="sort" name="sort">
-                  <option value="popular">Популярные</option>
-                  <option value="price-asc">Дешевле</option>
-                  <option value="price-desc">Дороже</option>
-                  <option value="name">По названию</option>
-                </select>
-              </div>
-            </div>
-            <div class="row g-4" id="catalogGrid">
-              <div class="col-12 col-md-6 col-xl-4" data-id="lynace-k1" data-product-card="">
-                <article class="card product-card h-100">
-                  <div class="product-card__visual position-relative">
-                    <a aria-hidden="true" href="product.html?id=lynace-k1" tabindex="-1"
-                      ><img
-                        alt=""
-                        class="card-img-top"
-                        height="500"
-                        loading="lazy"
-                        src="images/lynace-k1.webp"
-                        width="800"
-                    /></a>
-                    <span class="badge product-card__badge">Новинка</span>
-                    <button
-                      aria-label="В избранное: Lynace K1 Dragon"
-                      aria-pressed="false"
-                      class="btn product-card__favorite"
-                      data-favorite="lynace-k1"
-                      type="button"
+                </h3>
+                <p class="card-text text-body-secondary small flex-grow-1">
+                  Механическая клавиатура в красном корпусе
+                </p>
+                <div class="d-flex align-items-center flex-wrap gap-2 mb-3">
+                  <span class="fw-semibold fs-5">5 990 ₽</span
+                  ><del class="small text-body-secondary">6 990 ₽</del>
+                </div>
+                <div class="d-flex gap-2">
+                  <a class="btn btn-outline-dark flex-grow-1" href="product.html"
+                    >Подробнее</a
+                  ><a
+                    aria-label="Выбрать Lynace K1 Dragon"
+                    class="btn btn-primary"
+                    href="order.html"
+                    ><svg
+                      aria-hidden="true"
+                      class="icon"
+                      fill="none"
+                      height="22"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.7"
+                      viewBox="0 0 24 24"
+                      width="22"
                     >
-                      <svg
-                        aria-hidden="true"
-                        class="icon"
-                        fill="none"
-                        height="22"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="1.7"
-                        viewBox="0 0 24 24"
-                        width="22"
-                      >
-                        <path
-                          d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"
-                        ></path>
-                      </svg>
-                    </button>
-                  </div>
-                  <div class="card-body p-4 d-flex flex-column">
-                    <p class="eyebrow mb-2">Механические</p>
-                    <h3 class="h5 card-title">
-                      <a class="text-decoration-none text-body" href="product.html?id=lynace-k1"
-                        >Lynace K1 Dragon</a
-                      >
-                    </h3>
-                    <p class="card-text text-body-secondary small flex-grow-1">
-                      Механическая клавиатура в красном корпусе
-                    </p>
-                    <div class="d-flex align-items-center flex-wrap gap-2 mb-3">
-                      <span class="fw-semibold fs-5">5 990 ₽</span
-                      ><del class="small text-body-secondary">6 990 ₽</del>
-                    </div>
-                    <div class="d-flex gap-2">
-                      <a class="btn btn-outline-dark flex-grow-1" href="product.html?id=lynace-k1"
-                        >Подробнее</a
-                      ><a
-                        aria-label="Выбрать Lynace K1 Dragon"
-                        class="btn btn-primary"
-                        href="order.html?product=lynace-k1"
-                        ><svg
-                          aria-hidden="true"
-                          class="icon"
-                          fill="none"
-                          height="22"
-                          stroke="currentColor"
-                          stroke-linecap="round"
-                          stroke-linejoin="round"
-                          stroke-width="1.7"
-                          viewBox="0 0 24 24"
-                          width="22"
-                        >
-                          <path d="M5 12h14m-6-6 6 6-6 6"></path></svg
-                      ></a>
-                    </div>
-                  </div>
-                </article>
+                      <path d="M5 12h14m-6-6 6 6-6 6"></path></svg
+                  ></a>
+                </div>
               </div>
-              <div class="col-12 col-md-6 col-xl-4" data-id="logitech-pro-x" data-product-card="">
-                <article class="card product-card h-100">
-                  <div class="product-card__visual position-relative">
-                    <a aria-hidden="true" href="product.html?id=logitech-pro-x" tabindex="-1"
-                      ><img
-                        alt=""
-                        class="card-img-top"
-                        height="500"
-                        loading="lazy"
-                        src="images/logitech-pro-x.webp"
-                        width="800"
-                    /></a>
-                    <span class="badge product-card__badge">Хит</span>
-                    <button
-                      aria-label="В избранное: Logitech G Pro X"
-                      aria-pressed="false"
-                      class="btn product-card__favorite"
-                      data-favorite="logitech-pro-x"
-                      type="button"
+            </article>
+          </div>
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card product-card h-100">
+              <div class="product-card__visual position-relative">
+                <a aria-hidden="true" href="product-logitech.html" tabindex="-1"
+                  ><img
+                    alt=""
+                    class="card-img-top"
+                    height="500"
+                    loading="lazy"
+                    src="images/logitech-pro-x.webp"
+                    width="800"
+                /></a>
+                <span class="badge product-card__badge">Хит</span>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <p class="eyebrow mb-2">Механические</p>
+                <h3 class="h5 card-title">
+                  <a
+                    class="text-decoration-none text-body"
+                    href="product-logitech.html"
+                    >Logitech G Pro X</a
+                  >
+                </h3>
+                <p class="card-text text-body-secondary small flex-grow-1">
+                  Компактная модель со сменными переключателями
+                </p>
+                <div class="d-flex align-items-center flex-wrap gap-2 mb-3">
+                  <span class="fw-semibold fs-5">12 990 ₽</span>
+                </div>
+                <div class="d-flex gap-2">
+                  <a
+                    class="btn btn-outline-dark flex-grow-1"
+                    href="product-logitech.html"
+                    >Подробнее</a
+                  ><a
+                    aria-label="Выбрать Logitech G Pro X"
+                    class="btn btn-primary"
+                    href="order.html"
+                    ><svg
+                      aria-hidden="true"
+                      class="icon"
+                      fill="none"
+                      height="22"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.7"
+                      viewBox="0 0 24 24"
+                      width="22"
                     >
-                      <svg
-                        aria-hidden="true"
-                        class="icon"
-                        fill="none"
-                        height="22"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="1.7"
-                        viewBox="0 0 24 24"
-                        width="22"
-                      >
-                        <path
-                          d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"
-                        ></path>
-                      </svg>
-                    </button>
-                  </div>
-                  <div class="card-body p-4 d-flex flex-column">
-                    <p class="eyebrow mb-2">Механические</p>
-                    <h3 class="h5 card-title">
-                      <a
-                        class="text-decoration-none text-body"
-                        href="product.html?id=logitech-pro-x"
-                        >Logitech G Pro X</a
-                      >
-                    </h3>
-                    <p class="card-text text-body-secondary small flex-grow-1">
-                      Компактная модель со сменными переключателями
-                    </p>
-                    <div class="d-flex align-items-center flex-wrap gap-2 mb-3">
-                      <span class="fw-semibold fs-5">12 990 ₽</span>
-                    </div>
-                    <div class="d-flex gap-2">
-                      <a
-                        class="btn btn-outline-dark flex-grow-1"
-                        href="product.html?id=logitech-pro-x"
-                        >Подробнее</a
-                      ><a
-                        aria-label="Выбрать Logitech G Pro X"
-                        class="btn btn-primary"
-                        href="order.html?product=logitech-pro-x"
-                        ><svg
-                          aria-hidden="true"
-                          class="icon"
-                          fill="none"
-                          height="22"
-                          stroke="currentColor"
-                          stroke-linecap="round"
-                          stroke-linejoin="round"
-                          stroke-width="1.7"
-                          viewBox="0 0 24 24"
-                          width="22"
-                        >
-                          <path d="M5 12h14m-6-6 6 6-6 6"></path></svg
-                      ></a>
-                    </div>
-                  </div>
-                </article>
+                      <path d="M5 12h14m-6-6 6 6-6 6"></path></svg
+                  ></a>
+                </div>
               </div>
-              <div
-                class="col-12 col-md-6 col-xl-4"
-                data-id="razer-huntsman-v2"
-                data-product-card=""
-              >
-                <article class="card product-card h-100">
-                  <div class="product-card__visual position-relative">
-                    <a aria-hidden="true" href="product.html?id=razer-huntsman-v2" tabindex="-1"
-                      ><img
-                        alt=""
-                        class="card-img-top"
-                        height="500"
-                        loading="lazy"
-                        src="images/razer-huntsman-v2.webp"
-                        width="800"
-                    /></a>
-                    <span class="badge product-card__badge">Оптика</span>
-                    <button
-                      aria-label="В избранное: Razer Huntsman V2"
-                      aria-pressed="false"
-                      class="btn product-card__favorite"
-                      data-favorite="razer-huntsman-v2"
-                      type="button"
+            </article>
+          </div>
+          <div
+            class="col-12 col-md-6 col-lg-4"
+          >
+            <article class="card product-card h-100">
+              <div class="product-card__visual position-relative">
+                <a aria-hidden="true" href="product-razer.html" tabindex="-1"
+                  ><img
+                    alt=""
+                    class="card-img-top"
+                    height="500"
+                    loading="lazy"
+                    src="images/razer-huntsman-v2.webp"
+                    width="800"
+                /></a>
+                <span class="badge product-card__badge">Оптика</span>
+              </div>
+              <div class="card-body p-4 d-flex flex-column">
+                <p class="eyebrow mb-2">Оптические</p>
+                <h3 class="h5 card-title">
+                  <a
+                    class="text-decoration-none text-body"
+                    href="product-razer.html"
+                    >Razer Huntsman V2</a
+                  >
+                </h3>
+                <p class="card-text text-body-secondary small flex-grow-1">
+                  Полноразмерная модель с оптическими переключателями
+                </p>
+                <div class="d-flex align-items-center flex-wrap gap-2 mb-3">
+                  <span class="fw-semibold fs-5">17 990 ₽</span
+                  ><del class="small text-body-secondary">19 990 ₽</del>
+                </div>
+                <div class="d-flex gap-2">
+                  <a
+                    class="btn btn-outline-dark flex-grow-1"
+                    href="product-razer.html"
+                    >Подробнее</a
+                  ><a
+                    aria-label="Выбрать Razer Huntsman V2"
+                    class="btn btn-primary"
+                    href="order.html"
+                    ><svg
+                      aria-hidden="true"
+                      class="icon"
+                      fill="none"
+                      height="22"
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="1.7"
+                      viewBox="0 0 24 24"
+                      width="22"
                     >
-                      <svg
-                        aria-hidden="true"
-                        class="icon"
-                        fill="none"
-                        height="22"
-                        stroke="currentColor"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="1.7"
-                        viewBox="0 0 24 24"
-                        width="22"
-                      >
-                        <path
-                          d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"
-                        ></path>
-                      </svg>
-                    </button>
-                  </div>
-                  <div class="card-body p-4 d-flex flex-column">
-                    <p class="eyebrow mb-2">Оптические</p>
-                    <h3 class="h5 card-title">
-                      <a
-                        class="text-decoration-none text-body"
-                        href="product.html?id=razer-huntsman-v2"
-                        >Razer Huntsman V2</a
-                      >
-                    </h3>
-                    <p class="card-text text-body-secondary small flex-grow-1">
-                      Полноразмерная модель с оптическими переключателями
-                    </p>
-                    <div class="d-flex align-items-center flex-wrap gap-2 mb-3">
-                      <span class="fw-semibold fs-5">17 990 ₽</span
-                      ><del class="small text-body-secondary">19 990 ₽</del>
-                    </div>
-                    <div class="d-flex gap-2">
-                      <a
-                        class="btn btn-outline-dark flex-grow-1"
-                        href="product.html?id=razer-huntsman-v2"
-                        >Подробнее</a
-                      ><a
-                        aria-label="Выбрать Razer Huntsman V2"
-                        class="btn btn-primary"
-                        href="order.html?product=razer-huntsman-v2"
-                        ><svg
-                          aria-hidden="true"
-                          class="icon"
-                          fill="none"
-                          height="22"
-                          stroke="currentColor"
-                          stroke-linecap="round"
-                          stroke-linejoin="round"
-                          stroke-width="1.7"
-                          viewBox="0 0 24 24"
-                          width="22"
-                        >
-                          <path d="M5 12h14m-6-6 6 6-6 6"></path></svg
-                      ></a>
-                    </div>
-                  </div>
-                </article>
+                      <path d="M5 12h14m-6-6 6 6-6 6"></path></svg
+                  ></a>
+                </div>
               </div>
-            </div>
-            <div class="alert alert-light border mt-4" hidden="" id="catalogEmpty">
-              <p class="mb-1">По этим фильтрам ничего не нашлось</p>
-              <button class="btn btn-link p-0" data-reset-filters="" type="button">
-                Сбросить фильтры
-              </button>
-            </div>
+            </article>
           </div>
         </div>
       </section>
@@ -432,9 +250,6 @@
             <ul class="list-unstyled">
               <li>
                 <a href="catalog.html"> Каталог </a>
-              </li>
-              <li>
-                <a href="favorites.html"> Избранное </a>
               </li>
               <li>
                 <a href="order.html"> Оставить заявку </a>
@@ -463,27 +278,6 @@
         </div>
       </div>
     </footer>
-    <div class="toast-container position-fixed bottom-0 end-0 p-3">
-      <div aria-atomic="true" aria-live="polite" class="toast" id="siteToast" role="status">
-        <div class="toast-header">
-          <strong class="me-auto">KeyboardShop</strong>
-          <button
-            aria-label="Закрыть уведомление"
-            class="btn-close"
-            data-bs-dismiss="toast"
-            type="button"
-          ></button>
-        </div>
-        <div class="toast-body" id="toastMessage"></div>
-      </div>
-    </div>
-    <noscript>
-      <div class="alert alert-warning container my-3">
-        Включите JavaScript для фильтров, избранного и проверки заявки
-      </div>
-    </noscript>
     <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="js/products.js"></script>
-    <script src="js/main.js"></script>
   </body>
 </html>

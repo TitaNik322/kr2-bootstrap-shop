@@ -49,25 +49,6 @@
               </li>
             </ul>
             <div class="d-flex gap-2 pt-3 pt-lg-0">
-              <a aria-label="Избранное" class="btn btn-light" href="favorites.html">
-                <svg
-                  aria-hidden="true"
-                  class="icon"
-                  fill="none"
-                  height="22"
-                  stroke="currentColor"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="1.7"
-                  viewBox="0 0 24 24"
-                  width="22"
-                >
-                  <path
-                    d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"
-                  ></path>
-                </svg>
-                <span class="badge text-bg-dark" data-favorite-count=""> 0 </span>
-              </a>
               <a class="btn btn-outline-dark" href="order.html"> Оставить заявку </a>
             </div>
           </div>
@@ -90,16 +71,9 @@
               Имя, почта, телефон и комментарий входят в данные заявки. При выборе курьера
               добавляется адрес доставки
             </p>
-            <h2 class="h4 mt-4">Избранное</h2>
-            <p>
-              В localStorage сохраняются только идентификаторы выбранных клавиатур. Повторное
-              нажатие на сердечко удаляет модель из подборки. При недоступном хранилище подборка
-              действует только в памяти текущей страницы
-            </p>
             <h2 class="h4 mt-4">Перед завершением</h2>
             <p>
-              В окне подтверждения можно проверить выбранную модель, количество и итоговую сумму.
-              Кнопка «Изменить» возвращает к форме
+              В форме можно выбрать модель, количество и способ получения
             </p>
             <a class="btn btn-outline-dark mt-3" href="order.html">Перейти к форме</a>
           </div>
@@ -118,9 +92,6 @@
             <ul class="list-unstyled">
               <li>
                 <a href="catalog.html"> Каталог </a>
-              </li>
-              <li>
-                <a href="favorites.html"> Избранное </a>
               </li>
               <li>
                 <a href="order.html"> Оставить заявку </a>
@@ -149,27 +120,6 @@
         </div>
       </div>
     </footer>
-    <div class="toast-container position-fixed bottom-0 end-0 p-3">
-      <div aria-atomic="true" aria-live="polite" class="toast" id="siteToast" role="status">
-        <div class="toast-header">
-          <strong class="me-auto">KeyboardShop</strong>
-          <button
-            aria-label="Закрыть уведомление"
-            class="btn-close"
-            data-bs-dismiss="toast"
-            type="button"
-          ></button>
-        </div>
-        <div class="toast-body" id="toastMessage"></div>
-      </div>
-    </div>
-    <noscript>
-      <div class="alert alert-warning container my-3">
-        Включите JavaScript для фильтров, избранного и проверки заявки
-      </div>
-    </noscript>
     <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="js/products.js"></script>
-    <script src="js/main.js"></script>
   </body>
 </html>

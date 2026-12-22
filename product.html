@@ -49,25 +49,6 @@
               </li>
             </ul>
             <div class="d-flex gap-2 pt-3 pt-lg-0">
-              <a aria-label="Избранное" class="btn btn-light" href="favorites.html">
-                <svg
-                  aria-hidden="true"
-                  class="icon"
-                  fill="none"
-                  height="22"
-                  stroke="currentColor"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="1.7"
-                  viewBox="0 0 24 24"
-                  width="22"
-                >
-                  <path
-                    d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"
-                  ></path>
-                </svg>
-                <span class="badge text-bg-dark" data-favorite-count=""> 0 </span>
-              </a>
               <a class="btn btn-outline-dark" href="order.html"> Оставить заявку </a>
             </div>
           </div>
@@ -84,36 +65,34 @@
         </ol>
       </nav>
       <section class="container pt-3 pb-5">
-        <div id="productContent">
+        <article>
           <div class="row gx-4 gy-5">
             <div class="col-12 col-md-6">
               <img
                 alt="Lynace K1 Dragon"
                 class="img-fluid rounded-4 detail-image"
                 height="340"
-                id="detailImage"
                 src="images/lynace-k1.webp"
                 width="420"
               />
             </div>
             <div class="col-12 col-md-6">
-              <p class="eyebrow" id="detailCategory">Механические</p>
+              <p class="eyebrow">Механические</p>
               <div class="d-flex gap-2 align-items-center mb-3">
-                <span class="badge text-bg-light" id="detailBadge">Новинка</span>
+                <span class="badge text-bg-light">Новинка</span>
               </div>
-              <h1 class="display-4 fw-semibold" id="detailName">Lynace K1 Dragon</h1>
-              <p class="lead text-body-secondary my-4" id="detailDescription">
+              <h1 class="display-4 fw-semibold">Lynace K1 Dragon</h1>
+              <p class="lead text-body-secondary my-4">
                 Красный корпус, съёмный кабель и компактная раскладка TKL
               </p>
               <div class="d-flex align-items-center gap-3 mb-4">
-                <span class="fs-2 fw-semibold" id="detailPrice">5 990 ₽</span>
-                <del class="text-body-secondary" id="detailOldPrice">6 990 ₽</del>
+                <span class="fs-2 fw-semibold">5 990 ₽</span>
+                <del class="text-body-secondary">6 990 ₽</del>
               </div>
               <div class="d-flex flex-wrap gap-3">
                 <a
                   class="btn btn-primary btn-lg"
-                  href="order.html?product=lynace-k1"
-                  id="detailOrder"
+                  href="order.html"
                 >
                   Оформить заявку
                   <svg
@@ -131,35 +110,9 @@
                     <path d="M5 12h14m-6-6 6 6-6 6"></path>
                   </svg>
                 </a>
-                <button
-                  aria-label="В избранное: Lynace K1 Dragon"
-                  aria-pressed="false"
-                  class="btn btn-outline-dark"
-                  data-favorite="lynace-k1"
-                  id="detailFavorite"
-                  type="button"
-                >
-                  <svg
-                    aria-hidden="true"
-                    class="icon"
-                    fill="none"
-                    height="22"
-                    stroke="currentColor"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="1.7"
-                    viewBox="0 0 24 24"
-                    width="22"
-                  >
-                    <path
-                      d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"
-                    ></path>
-                  </svg>
-                  В избранное
-                </button>
               </div>
               <p class="small text-body-secondary mt-3">
-                Перед подтверждением можно проверить данные заявки
+                В заявке можно выбрать модель и способ получения
               </p>
               <button
                 class="btn btn-link px-0"
@@ -215,7 +168,7 @@
                     <caption class="caption-top">
                       Характеристики выбранного товара
                     </caption>
-                    <tbody id="detailSpecs">
+                    <tbody>
                       <tr>
                         <th scope="row">Формат</th>
                         <td>80% (TKL)</td>
@@ -255,12 +208,7 @@
               </div>
             </div>
           </div>
-        </div>
-        <div class="alert alert-warning" hidden="" id="productNotFound">
-          <h1 class="h4">Товар не найден</h1>
-          <p>Выберите модель из каталога</p>
-          <a class="btn btn-dark" href="catalog.html"> Открыть каталог </a>
-        </div>
+        </article>
       </section>
       <div
         aria-hidden="true"
@@ -284,11 +232,11 @@
               <ol class="mb-0">
                 <li>Выберите товар и количество</li>
                 <li>Заполните контакты и способ получения</li>
-                <li>Проверьте данные в окне подтверждения</li>
+                <li>Проверьте выбранную модель и контакты</li>
               </ol>
             </div>
             <div class="modal-footer">
-              <a class="btn btn-primary" href="order.html?product=lynace-k1" id="helpOrder">
+              <a class="btn btn-primary" href="order.html">
                 Перейти к заявке
               </a>
             </div>
@@ -308,9 +256,6 @@
             <ul class="list-unstyled">
               <li>
                 <a href="catalog.html"> Каталог </a>
-              </li>
-              <li>
-                <a href="favorites.html"> Избранное </a>
               </li>
               <li>
                 <a href="order.html"> Оставить заявку </a>
@@ -339,27 +284,6 @@
         </div>
       </div>
     </footer>
-    <div class="toast-container position-fixed bottom-0 end-0 p-3">
-      <div aria-atomic="true" aria-live="polite" class="toast" id="siteToast" role="status">
-        <div class="toast-header">
-          <strong class="me-auto">KeyboardShop</strong>
-          <button
-            aria-label="Закрыть уведомление"
-            class="btn-close"
-            data-bs-dismiss="toast"
-            type="button"
-          ></button>
-        </div>
-        <div class="toast-body" id="toastMessage"></div>
-      </div>
-    </div>
-    <noscript>
-      <div class="alert alert-warning container my-3">
-        Включите JavaScript для фильтров, избранного и проверки заявки
-      </div>
-    </noscript>
     <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="js/products.js"></script>
-    <script src="js/main.js"></script>
   </body>
 </html>

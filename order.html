@@ -49,25 +49,6 @@
               </li>
             </ul>
             <div class="d-flex gap-2 pt-3 pt-lg-0">
-              <a aria-label="Избранное" class="btn btn-light" href="favorites.html">
-                <svg
-                  aria-hidden="true"
-                  class="icon"
-                  fill="none"
-                  height="22"
-                  stroke="currentColor"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="1.7"
-                  viewBox="0 0 24 24"
-                  width="22"
-                >
-                  <path
-                    d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"
-                  ></path>
-                </svg>
-                <span class="badge text-bg-dark" data-favorite-count=""> 0 </span>
-              </a>
               <a aria-current="page" class="btn btn-primary" href="order.html"> Оставить заявку </a>
             </div>
           </div>
@@ -86,28 +67,16 @@
       <section class="container pt-3 pb-5">
         <h1 class="display-5 fw-semibold mb-3">Оформление заявки</h1>
         <p class="text-body-secondary lead mb-0">
-          Выберите клавиатуру и способ получения, затем проверьте заявку
+          Выберите клавиатуру и способ получения
         </p>
-        <div
-          class="alert alert-success mt-4"
-          hidden=""
-          id="orderSuccess"
-          role="status"
-          tabindex="-1"
-        >
-          <h2 class="h4">Данные заявки проверены</h2>
-          <p id="successText"></p>
-          <a class="btn btn-outline-success" href="catalog.html"> Вернуться в каталог </a>
-          <button class="btn btn-success" id="newOrder" type="button">Новая заявка</button>
-        </div>
-        <div class="row gx-4 gy-5 mt-1" id="orderLayout">
+        <div class="row gx-4 gy-5 mt-1">
           <div class="col-12 col-lg-8">
-            <form id="orderForm" novalidate="">
-              <fieldset disabled="" id="orderFields">
+            <form>
+              <div class="alert alert-light border">
+                Поля со звёздочкой обязательны
+              </div>
+              <fieldset>
                 <legend class="visually-hidden">Данные заявки</legend>
-                <div class="alert alert-danger" hidden="" id="formErrors" role="alert">
-                  Проверьте отмеченные поля
-                </div>
                 <h2 class="h4 mb-4">Товар и количество</h2>
                 <div class="row g-3">
                   <div class="col-12 col-md-8">
@@ -115,15 +84,12 @@
                       Товар
                       <span aria-hidden="true"> * </span>
                     </label>
-                    <select class="form-select" id="orderProduct" name="product" required="">
+                    <select class="form-select" id="orderProduct" name="product" required>
                       <option value="">Выберите клавиатуру</option>
                       <option value="lynace-k1">Lynace K1 Dragon — 5 990 ₽</option>
                       <option value="logitech-pro-x">Logitech G Pro X — 12 990 ₽</option>
                       <option value="razer-huntsman-v2">Razer Huntsman V2 — 17 990 ₽</option>
                     </select>
-                    <div class="invalid-feedback" id="orderProductError">
-                      Выберите товар из списка
-                    </div>
                   </div>
                   <div class="col-12 col-md-4">
                     <label class="form-label" for="quantity"> Количество * </label>
@@ -133,12 +99,11 @@
                       max="10"
                       min="1"
                       name="quantity"
-                      required=""
+                      required
                       step="1"
                       type="number"
                       value="1"
                     />
-                    <div class="invalid-feedback" id="quantityError">Целое число от 1 до 10</div>
                   </div>
                 </div>
                 <h2 class="h4 mt-5 mb-4">Контактные данные</h2>
@@ -153,11 +118,8 @@
                       minlength="2"
                       name="name"
                       placeholder="Например, Александр"
-                      required=""
+                      required
                     />
-                    <div class="invalid-feedback" id="customerNameError">
-                      Введите имя: от 2 до 80 символов
-                    </div>
                   </div>
                   <div class="col-12 col-md-6">
                     <label class="form-label" for="email"> Электронная почта * </label>
@@ -168,31 +130,25 @@
                       maxlength="120"
                       name="email"
                       placeholder="name@example.com"
-                      required=""
+                      required
                       type="email"
                     />
-                    <div class="invalid-feedback" id="emailError">
-                      Введите корректный адрес электронной почты
-                    </div>
                   </div>
                   <div class="col-12 col-md-6">
                     <label class="form-label" for="phone"> Телефон * </label>
-                    <div class="input-group has-validation">
+                    <div class="input-group">
                       <span class="input-group-text"> тел. </span>
                       <input
-                        aria-describedby="phoneHint phoneError"
+                        aria-describedby="phoneHint"
                         autocomplete="tel"
                         class="form-control"
                         id="phone"
                         maxlength="25"
                         name="phone"
                         placeholder="+7 (999) 123-45-67"
-                        required=""
+                        required
                         type="tel"
                       />
-                      <div class="invalid-feedback" id="phoneError">
-                        Введите номер РФ: +7 или 8 и ещё 10 цифр
-                      </div>
                     </div>
                     <p class="form-text" id="phoneHint">Допустимы пробелы, скобки и дефисы</p>
                   </div>
@@ -202,11 +158,11 @@
                   <legend class="fs-6">Способ получения *</legend>
                   <div class="form-check mb-2">
                     <input
-                      checked=""
+                      checked
                       class="form-check-input"
                       id="pickup"
                       name="delivery"
-                      required=""
+                      required
                       type="radio"
                       value="pickup"
                     />
@@ -225,25 +181,21 @@
                     </label>
                   </div>
                 </fieldset>
-                <div class="mb-3" hidden="" id="addressField">
-                  <label class="form-label" for="address"> Адрес доставки * </label>
+                <div class="mb-3">
+                  <label class="form-label" for="address"> Адрес при доставке курьером </label>
                   <input
                     autocomplete="street-address"
                     class="form-control"
-                    disabled=""
                     id="address"
                     maxlength="250"
                     minlength="8"
                     name="address"
                   />
-                  <div class="invalid-feedback" id="addressError">
-                    Укажите город, улицу и дом (от 8 символов)
-                  </div>
                 </div>
                 <div class="mb-4">
                   <label class="form-label" for="comment"> Комментарий </label>
                   <textarea
-                    aria-describedby="commentCount"
+                    aria-describedby="commentLimit"
                     class="form-control"
                     id="comment"
                     maxlength="500"
@@ -251,14 +203,14 @@
                     placeholder="Что нам стоит учесть?"
                     rows="3"
                   ></textarea>
-                  <div class="form-text text-end" id="commentCount">0 / 500</div>
+                  <div class="form-text text-end" id="commentLimit">До 500 символов</div>
                 </div>
                 <div class="form-check mb-4">
                   <input
                     class="form-check-input"
                     id="consent"
                     name="consent"
-                    required=""
+                    required
                     type="checkbox"
                   />
                   <label class="form-check-label" for="consent">
@@ -268,97 +220,23 @@
                     >
                     *
                   </label>
-                  <div class="invalid-feedback" id="consentError">
-                    Подтвердите согласие для продолжения
-                  </div>
                 </div>
-                <button class="btn btn-primary btn-lg w-100" type="submit">
-                  Проверить заявку
-                  <svg
-                    aria-hidden="true"
-                    class="icon"
-                    fill="none"
-                    height="22"
-                    stroke="currentColor"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="1.7"
-                    viewBox="0 0 24 24"
-                    width="22"
-                  >
-                    <path d="M5 12h14m-6-6 6 6-6 6"></path>
-                  </svg>
+                <button class="btn btn-primary btn-lg w-100" type="submit" disabled>
+                  Оформить заявку
                 </button>
-                <p class="form-text mt-3">
-                  * Обязательные поля
-                </p>
               </fieldset>
             </form>
           </div>
-          <aside aria-label="Итог заявки" class="col-12 col-lg-4">
+          <aside aria-labelledby="orderDeliveryTitle" class="col-12 col-lg-4">
             <div class="order-summary p-4 rounded-4">
-              <h2 class="h4 mb-4">Ваша заявка</h2>
-              <img
-                alt=""
-                class="img-fluid rounded-3 mb-3 summary-image"
-                height="340"
-                hidden=""
-                id="summaryImage"
-                src="images/lynace-k1.webp"
-                width="420"
-              />
-              <p class="fw-semibold" id="summaryName">Товар пока не выбран</p>
-              <dl class="row small mb-0">
-                <dt class="col-7 fw-normal">Товары</dt>
-                <dd class="col-5 text-end" id="summarySubtotal">0 ₽</dd>
-                <dt class="col-7 fw-normal">Доставка</dt>
-                <dd class="col-5 text-end" id="summaryDelivery">0 ₽</dd>
-              </dl>
-              <hr />
-              <div
-                aria-atomic="true"
-                aria-live="polite"
-                class="d-flex justify-content-between fs-5 fw-semibold"
-              >
-                <span> Итого </span>
-                <span id="summaryTotal"> 0 ₽ </span>
-              </div>
+              <h2 class="h4 mb-3" id="orderDeliveryTitle">Получение</h2>
+              <p>Самовывоз бесплатный</p>
+              <p>Доставка курьером стоит 390 ₽, от 10 000 ₽ — бесплатно</p>
+              <a href="delivery.html">Условия доставки</a>
             </div>
           </aside>
         </div>
       </section>
-      <div
-        aria-hidden="true"
-        aria-labelledby="confirmTitle"
-        class="modal fade"
-        id="confirmModal"
-        tabindex="-1"
-      >
-        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
-          <div class="modal-content">
-            <div class="modal-header">
-              <h2 class="modal-title fs-5" id="confirmTitle">Проверьте заявку</h2>
-              <button
-                aria-label="Закрыть"
-                class="btn-close"
-                data-bs-dismiss="modal"
-                type="button"
-              ></button>
-            </div>
-            <div class="modal-body">
-              <dl class="mb-0" id="confirmationDetails"></dl>
-            </div>
-            <div class="modal-footer">
-              <button class="btn btn-outline-dark" data-bs-dismiss="modal" type="button">
-                Изменить
-              </button>
-              <button class="btn btn-primary" id="confirmOrder" type="button">
-                Подтвердить заявку
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
     </main>
     <footer class="site-footer mt-auto pt-5 pb-4">
       <div class="container">
@@ -372,9 +250,6 @@
             <ul class="list-unstyled">
               <li>
                 <a href="catalog.html"> Каталог </a>
-              </li>
-              <li>
-                <a href="favorites.html"> Избранное </a>
               </li>
               <li>
                 <a href="order.html"> Оставить заявку </a>
@@ -403,27 +278,6 @@
         </div>
       </div>
     </footer>
-    <div class="toast-container position-fixed bottom-0 end-0 p-3">
-      <div aria-atomic="true" aria-live="polite" class="toast" id="siteToast" role="status">
-        <div class="toast-header">
-          <strong class="me-auto">KeyboardShop</strong>
-          <button
-            aria-label="Закрыть уведомление"
-            class="btn-close"
-            data-bs-dismiss="toast"
-            type="button"
-          ></button>
-        </div>
-        <div class="toast-body" id="toastMessage"></div>
-      </div>
-    </div>
-    <noscript>
-      <div class="alert alert-warning container my-3">
-        Включите JavaScript для фильтров, избранного и проверки заявки
-      </div>
-    </noscript>
     <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="js/products.js"></script>
-    <script src="js/main.js"></script>
   </body>
 </html>
